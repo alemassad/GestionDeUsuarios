@@ -30,9 +30,6 @@ Este proyecto es una API REST y frontend basico de manejo de usuarios desarrolla
 - `src/main/resources/static`: Archivos estáticos (HTML, CSS, JS, imágenes)
 - `src/main/resources/application.properties`: Configuración de la aplicación
 
-## Autor
-- Desarrollado por [Tu Nombre]
-
 
 ## Cómo ejecutar
 1. Copia el archivo de ejemplo:
