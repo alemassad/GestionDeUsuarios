@@ -1,0 +1,17 @@
+{"properties": [
+  {
+    "name": "app.jwt.secret",
+    "type": "java.lang.String",
+    "description": "Clave secreta para firmar JWT."
+  },
+  {
+    "name": "app.jwt.issuer",
+    "type": "java.lang.String",
+    "description": "Issuer del JWT."
+  },
+  {
+    "name": "app.jwt.ttlMillis",
+    "type": "java.lang.Long",
+    "description": "Tiempo de vida del JWT en milisegundos."
+  }
+]}
